@@ -57,12 +57,10 @@ spec:
       namespace: envoy-gateway-system
   hostnames: [bot.vatusa.net]
   rules:
-    # nginx rewrite-target "/" on path "/" sent every request to "/".
+    # nginx rewrite-target "/" on path "/" preserved the path; no rewrite needed.
     - matches: [{ path: { type: PathPrefix, value: / } }]
       backendRefs: [{ group: "", kind: Service, name: discord-bot-v3-web-shim, port: 9002, weight: 1 }]
       filters:
-        - type: URLRewrite
-          urlRewrite: { path: { type: ReplaceFullPath, replaceFullPath: / } }
         - type: ResponseHeaderModifier
           responseHeaderModifier:
             set:

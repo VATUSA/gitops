@@ -74,7 +74,7 @@ patches:
 images:
 - name: vatusa/api
   newName: vatusa/api
-  newTag: 2da03fa50161eff21964e1c4c75359f17e1d0e37
+  newTag: b0379238440846acbb827f701bcab88d1adff644
 - name: vatusa/discord-bot-v3
   newName: vatusa/discord-bot-v3
   newTag: 3092c305073265a6363f48f3e3f206f395f0c754

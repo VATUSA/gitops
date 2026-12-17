@@ -19,7 +19,7 @@ patches:
 images:
 - name: vatusa/portal
   newName: vatusa/portal
-  newTag: 6c6e4a9c2abf58a78bf118ca3bf70de189a2792f
+  newTag: 8721f470c57141f25c15976ad92c96ec60316005
 - name: vatusa/staff
   newName: vatusa/staff
   newTag: 6c6e4a9c2abf58a78bf118ca3bf70de189a2792f
